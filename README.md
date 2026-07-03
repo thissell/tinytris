@@ -26,8 +26,10 @@ jumps, and I don't think I did a great job managing the
 registers as well as I could have.
 
 For now, I think this is the smallest tetris that exists,
-which is pretty cool. Enjoy -- and if you can beat it,
-email me @ jackson@thissell.me
+which is pretty cool. Enjoy -- and if you can beat the byte footprint
+with similar or more features, email me @ jackson@thissell.me with
+a nasty, evil email and parade your accomplishment around town.
+I would be happy with that.
 
 ---
 
