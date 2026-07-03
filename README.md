@@ -28,3 +28,10 @@ registers as well as I could have.
 For now, I think this is the smallest tetris that exists,
 which is pretty cool. Enjoy -- and if you can beat it,
 email me @ jackson@thissell.me
+
+---
+
+AI Statement: I asked Claude a couple questions about some
+string instructions like `repne scasw` which I'm less familiar
+with. It was just easier to me than scouring the x86 instruction
+tables. **No code was written by AI.**
